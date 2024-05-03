@@ -38,7 +38,7 @@ If you encounter any issues or require assistance while using Platoon Console, o
 
 ### Contributing
 
-We're constantly working to improve Platoon Console and welcome contributions from the Code Platoon community. Whether it's reporting bugs, suggesting new features, or even contributing code, your input is invaluable in shaping the future of our platform. Visit our GitHub repository at [Platoon Console GitHub](https://github.com/platoonconsole) to get involved.
+We're constantly working to improve Platoon Console and welcome contributions from the Code Platoon community. Whether it's reporting bugs, suggesting new features, or even contributing code, your input is invaluable in shaping the future of our platform. Visit our GitHub repository at [Platoon Console GitHub](https://github.com/L-Carr/Platoon-Console) to get involved.
 
 ### About Code Platoon
 
